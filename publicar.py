@@ -16,6 +16,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 CFG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
 V = CFG.get("versao_api", "v26.0")
+HOST = CFG.get("api_host", "graph.facebook.com")   # graph.instagram.com = login do Instagram, sem Página
 IG_PADRAO = CFG["instagram_id"]
 PAGINA_PADRAO = CFG["pagina_id"]
 CONTAS = CFG.get("contas", {})
@@ -37,7 +38,7 @@ class MetaError(Exception):
 def api(metodo, caminho, token, **params):
     """Chama a Graph API. O token vai no cabecalho, nunca na URL."""
     params = {k: v for k, v in params.items() if v is not None}
-    url = f"https://graph.facebook.com/{V}/{caminho}"
+    url = f"https://{HOST}/{V}/{caminho}"
     dados = None
     if metodo == "GET":
         url += "?" + urllib.parse.urlencode(params)
@@ -344,7 +345,7 @@ def main():
                 mover(jf, post, "atrasados", "invalido", erro)
             continue
 
-        padrao = ["instagram", "facebook"] + (["site"] if "site" in post else [])
+        padrao = ["instagram"] + (["facebook"] if PAGINA_PADRAO else []) + (["site"] if "site" in post else [])
         plataformas = post.get("plataformas", padrao)
         resultado = post.setdefault("resultado", {})
         falhou = False

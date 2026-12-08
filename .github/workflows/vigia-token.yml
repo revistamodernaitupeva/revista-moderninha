@@ -20,7 +20,9 @@ jobs:
           python3 - <<'PY'
           import os, json, sys, urllib.request, urllib.error
           cfg = json.load(open("config.json"))
-          url = (f"https://graph.facebook.com/{cfg['versao_api']}/"
+          if not cfg.get("instagram_id"):
+              print("Ainda sem instagram_id no config.json; nada a testar."); sys.exit(0)
+          url = (f"https://{cfg.get('api_host', 'graph.facebook.com')}/{cfg['versao_api']}/"
                  f"{cfg['instagram_id']}/content_publishing_limit"
                  "?fields=quota_usage,config")
           req = urllib.request.Request(

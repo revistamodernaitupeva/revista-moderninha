@@ -1,5 +1,5 @@
 {
-  "nome": "Revista Moderninha (@revistamoderninha / Página Revista Moderninha)",
+  "nome": "Revista Moderninha (@revistamoderninha) - por enquanto só Instagram, via login do Instagram",
   "pagina_id": "",
   "instagram_id": "",
   "versao_api": "v26.0",
@@ -7,5 +7,6 @@
   "atraso_maximo_horas": 3,
   "site_url": "",
   "site_para_todos": false,
-  "contas": {}
+  "contas": {},
+  "api_host": "graph.instagram.com"
 }

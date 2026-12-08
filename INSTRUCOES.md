@@ -7,6 +7,7 @@ Repositório SÓ da Revista Moderninha (portal teen). Não misturar com o `publi
 - O robô (`publicar.py`, workflow "Publicar") publica no Instagram e no Facebook pela API oficial da Meta.
 - Janela: publica de `horario - 10 min` até `horario + 3 h`. Fora disso vai para `atrasados/`. Depois de publicar vai para `publicados/` com os links em `resultado`.
 - Pausa de emergência: criar um arquivo `PAUSA` na raiz.
+- **Modo atual: só Instagram**, pela API com login do Instagram (`api_host: graph.instagram.com` no config.json), sem Página do Facebook. O token gerado no painel de desenvolvedores vale 60 dias: renovar antes de vencer. Quando o Facebook for conectado, voltar `api_host` para `graph.facebook.com`, trocar o token e preencher `pagina_id`.
 - Token da Meta: Secret `META_TOKEN` (GitHub → Settings → Secrets → Actions). Nunca em código ou no chat.
 - IDs da conta: `config.json` → `instagram_id` e `pagina_id` (pegar rodando o workflow "Teste de conexao Meta").
 - **O repositório precisa ser público**: a Meta baixa a imagem pelo link raw.githubusercontent.com.
