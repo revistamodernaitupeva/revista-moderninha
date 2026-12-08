@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nRetrospectiva Spotify 2026: os Mais Ouvidos do Brasil\n\n🎧 Já viu a sua Retrospectiva? O Spotify revelou os campeões de 2026 no Brasil, e o funk e o sertanejo dominaram.\n\nMC Ryan SP foi o artista mais ouvido do país, seguido por Henrique & Juliano e Panda. A música mais tocada foi “Eu Te Seguro – Ao Vivo”, do Panda.\n\nEntre as mulheres, Anitta ficou em primeiro lugar. E o K-pop marcou presença: ARIRANG, do BTS, foi o segundo álbum mais ouvido do Brasil.\n\n#SpotifyWrapped #Retrospectiva2026 #Musica #Spotify #RevistaModerninha\n\nFonte: Band | Imagem: PJ, CC BY-SA 3.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Band",
   "foto_credito": "PJ, CC BY-SA 3.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-12T12:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-12T12:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-12T12:00:00-03:00"
+    }
+  }
 }

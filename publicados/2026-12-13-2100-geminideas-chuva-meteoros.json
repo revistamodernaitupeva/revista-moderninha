@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nHoje Tem Chuva de Meteoros! Veja Como Ver as Geminídeas\n\n🌠 Prepara o pedido! A chuva de meteoros Geminídeas chega ao auge na noite de hoje para amanhã e costuma ser a mais intensa do ano.\n\nNo Brasil, o melhor momento é depois da meia-noite, olhando para o nordeste. A lua fina deixa o céu mais escuro, e não precisa de telescópio: é a olho nu mesmo.\n\nCuriosidade: diferente da maioria das chuvas de meteoros, que vêm de cometas, as Geminídeas nascem dos restos de um asteroide chamado Faetonte.\n\n📅 Noite de domingo (13) para segunda (14)\n⏰ Depois da meia-noite\n📍 Longe das luzes da cidade\n\n#Geminideas #ChuvaDeMeteoros #Astronomia #Ciencia #RevistaModerninha\n\nFonte: Catraca Livre | Imagem: International Gemini Observatory/NOIRLab, CC BY 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Catraca Livre",
   "foto_credito": "International Gemini Observatory/NOIRLab, CC BY 4.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-13T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-13T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-13T21:00:00-03:00"
+    }
+  }
 }

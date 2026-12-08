@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nOBMEP 2026: Lista de Premiados Sai Amanhã!\n\n🏅 Fez a OBMEP? A lista de premiados da Olimpíada Brasileira de Matemática das Escolas Públicas sai amanhã.\n\nO resultado final da 21ª edição vai mostrar os medalhistas de ouro, prata e bronze e as menções honrosas. A consulta é feita no site oficial da olimpíada.\n\nA segunda fase, com prova discursiva, aconteceu em outubro. Boa sorte, galera!\n\n📅 Terça-feira, 15 de dezembro\n📍 www.obmep.org.br\n\n#OBMEP #Matematica #Olimpiada #Escola #RevistaModerninha\n\nFonte: Vestibulando Web | Imagem: David Malone, CC BY 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Vestibulando Web",
   "foto_credito": "David Malone, CC BY 4.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-14T17:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-14T17:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-14T17:00:00-03:00"
+    }
+  }
 }

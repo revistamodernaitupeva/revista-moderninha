@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nVingadores: Doutor Destino Chega aos Cinemas Nesta Semana!\n\n🦸 A espera acabou! Vingadores: Doutor Destino chega aos cinemas nesta semana, com sessões a partir de quarta-feira (16).\n\nNo filme dos irmãos Russo, Vingadores, Quarteto Fantástico, X-Men e Thunderbolts se unem contra Victor Von Doom, vivido por Robert Downey Jr.\n\nO longa tem cerca de 2h45 de duração, e a pré-venda no Brasil já passou de 1 milhão de ingressos.\n\n📅 A partir de 16 de dezembro\n📍 Nos cinemas\n\n#Vingadores #DoutorDestino #Marvel #Cinema #RevistaModerninha\n\nFonte: Omelete | Imagem: JIP, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Omelete",
   "foto_credito": "JIP, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-14T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-14T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-14T21:00:00-03:00"
+    }
+  }
 }

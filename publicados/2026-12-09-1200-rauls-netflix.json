@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nRAULS: Série Brasileira Estreia Hoje na Netflix!\n\n🎬 Chega hoje à Netflix RAULS, nova série brasileira dos mesmos produtores de Sintonia.\n\nNa história, uma dívida coloca em risco a casa onde Biel mora com a mãe. E aí começa a corrida para não perder o lar.\n\n📅 Estreia: quarta-feira, 9 de dezembro\n📍 Netflix\n\n#RAULS #Netflix #SerieBrasileira #Estreia #RevistaModerninha\n\nFonte: Netflix | Imagem: Oliur Rahman, CC0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Netflix",
   "foto_credito": "Oliur Rahman, CC0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-09T12:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-09T12:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-09T12:00:00-03:00"
+    }
+  }
 }

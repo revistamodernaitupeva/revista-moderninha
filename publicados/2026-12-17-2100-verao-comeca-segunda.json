@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nO Verão Começa Segunda-Feira, às 17h50!\n\n🏖️ Contagem regressiva para o verão! A estação começa oficialmente na segunda-feira, 21 de dezembro, às 17h50 (horário de Brasília).\n\nO momento marca o solstício de verão no Hemisfério Sul. É quando o Sol passa mais tempo no céu, por isso 21 de dezembro é o dia mais longo do ano em quase todo o Brasil.\n\nO verão vai até 20 de março de 2027. Bora aproveitar com protetor solar!\n\n📅 Segunda-feira, 21 de dezembro\n⏰ 17h50 (Brasília)\n\n#Verao #Solsticio #Ciencia #Ferias #RevistaModerninha\n\nFonte: Catraca Livre | Imagem: Sergiy Galyonkin, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Catraca Livre",
   "foto_credito": "Sergiy Galyonkin, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-17T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-17T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-17T21:00:00-03:00"
+    }
+  }
 }

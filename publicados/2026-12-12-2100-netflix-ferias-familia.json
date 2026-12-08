@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nMaratona de Férias: Kung Fu Panda e Mais Filmes na Netflix\n\n🍿 As férias chegaram e a Netflix ajudou na maratona! Os três primeiros filmes de Kung Fu Panda estão entre as novidades de dezembro na plataforma.\n\nTambém entraram no catálogo as animações O Touro Ferdinando e O Fada do Dente, ótimas para ver em família.\n\nE o mês ainda reserva estreias como a animação Ray Gunn, do diretor de Os Incríveis, no dia 18.\n\n#Netflix #KungFuPanda #Ferias #Filmes #RevistaModerninha\n\nFonte: Critical Hits | Imagem: Alex Munsell, CC0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Critical Hits",
   "foto_credito": "Alex Munsell, CC0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-12T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-12T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-12T21:00:00-03:00"
+    }
+  }
 }

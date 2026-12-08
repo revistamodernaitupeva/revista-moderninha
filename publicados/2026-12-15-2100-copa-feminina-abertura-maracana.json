@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nCopa Feminina 2027: Brasil Estreia no Maracanã!\n\n⚽ A Copa do Mundo Feminina de 2027 já tem grupos definidos, e o Brasil vai abrir o torneio em casa, no Maracanã.\n\nO Mundial será disputado entre 24 de junho e 25 de julho de 2027, com 32 seleções em oito cidades-sede. É a primeira vez que a competição acontece na América do Sul, e a grande final também será no Maracanã.\n\n📅 Abertura: 24 de junho de 2027\n📍 Maracanã, Rio de Janeiro\n\n#CopaDoMundoFeminina #SelecaoFeminina #Maracana #Futebol #RevistaModerninha\n\nFonte: Band | Imagem: Rob / BBM Explorer, CC BY 2.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Band",
   "foto_credito": "Rob / BBM Explorer, CC BY 2.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-15T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-15T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-15T21:00:00-03:00"
+    }
+  }
 }

@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nDuna: Parte Três Estreia Amanhã nos Cinemas\n\n🏜️ Arrakis está de volta! Duna: Parte Três estreia amanhã nos cinemas brasileiros, com sessões antecipadas em algumas salas.\n\nDirigido por Denis Villeneuve, o filme traz de novo Timothée Chalamet, Zendaya e Jason Momoa no elenco.\n\nA estreia caiu na mesma semana de Vingadores: Doutor Destino, e o duelo nas bilheterias ganhou até apelido: “Dunesday”.\n\n📅 Estreia: 17 de dezembro\n📍 Nos cinemas\n\n#Duna #DunaParteTres #Zendaya #Cinema #RevistaModerninha\n\nFonte: Olhar Digital | Imagem: Yathin S Krishnappa, CC BY-SA 3.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Olhar Digital",
   "foto_credito": "Yathin S Krishnappa, CC BY-SA 3.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-16T12:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-16T12:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-16T12:00:00-03:00"
+    }
+  }
 }

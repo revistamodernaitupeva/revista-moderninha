@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nBad Bunny é o Mais Ouvido do Mundo Pela Quinta Vez\n\n🌎 Bad Bunny fez de novo! Pela quinta vez, ele foi o artista mais ouvido do mundo no Spotify, segundo a retrospectiva de 2026.\n\nO top 5 global ainda tem Drake, Taylor Swift, The Weeknd e BTS. O álbum mais ouvido do planeta foi DeBÍ TiRAR MáS FOToS, do próprio Bad Bunny, pelo segundo ano seguido.\n\nE o K-pop brilhou: ARIRANG, do BTS, ficou em segundo lugar entre os álbuns mais ouvidos do mundo.\n\n#SpotifyWrapped #BadBunny #BTS #Musica #RevistaModerninha\n\nFonte: Rolling Stone Brasil | Imagem: Pjotr Mahhonin, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Rolling Stone Brasil",
   "foto_credito": "Pjotr Mahhonin, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-17T17:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-17T17:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-17T17:00:00-03:00"
+    }
+  }
 }

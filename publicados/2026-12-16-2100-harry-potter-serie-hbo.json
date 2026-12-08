@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nSérie de Harry Potter Estreia no Natal com Dois Episódios\n\n⚡ Natal mágico! A nova série de Harry Potter estreia na HBO Max no dia 25 de dezembro, com dois episódios de uma vez.\n\nA primeira temporada adapta A Pedra Filosofal em oito episódios. Dominic McLaughlin vive Harry, ao lado de John Lithgow como Dumbledore, Paapa Essiedu como Snape e Nick Frost como Hagrid.\n\nDepois da estreia, os episódios saem aos domingos, e a série já foi renovada para a segunda temporada.\n\n📅 25 de dezembro\n⏰ 5h (Brasília)\n📍 HBO Max\n\n#HarryPotter #HBOMax #Hogwarts #Series #RevistaModerninha\n\nFonte: Rolling Stone Brasil | Imagem: Dr.Haus, CC BY-SA 3.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Rolling Stone Brasil",
   "foto_credito": "Dr.Haus, CC BY-SA 3.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-16T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-16T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-16T21:00:00-03:00"
+    }
+  }
 }

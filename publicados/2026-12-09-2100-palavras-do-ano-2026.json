@@ -10,7 +10,14 @@
   "legenda": "Siga: @revistamoderninha\n\nAs Palavras do Ano de 2026 Falam de Inteligência Artificial\n\n📚 Todo fim de ano, os grandes dicionários de inglês escolhem uma palavra que resume o ano. E em 2026 o tema foi um só: inteligência artificial.\n\nO Dicionário Oxford elegeu “slopaganda”, termo para a propaganda automatizada e de baixa qualidade, feita com IA, que inunda as redes sociais.\n\nJá o Dicionário Cambridge escolheu “human” (humano), num ano em que a IA deixou menos clara a fronteira entre pessoas e máquinas. Em 2025, as escolhidas tinham sido “rage bait” e “parassocial”.\n\n#PalavraDoAno #Oxford #Cambridge #InteligenciaArtificial #RevistaModerninha\n\nFonte: Folha de Pernambuco | Imagem: Cullen328, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Folha de Pernambuco",
   "foto_credito": "Cullen328, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "horario_previsto": "2026-12-09T21:00:00-03:00",
-  "status": "rascunho",
-  "lote": "2026-12-09 a 18"
+  "status": "agendado",
+  "lote": "2026-12-09 a 18",
+  "horario": "2026-12-09T21:00:00-03:00",
+  "aprovado_em": "2026-12-08T20:31:00-03:00",
+  "via": "Meta Business Suite (agendado pelo Claude no Chrome)",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-09T21:00:00-03:00"
+    }
+  }
 }
