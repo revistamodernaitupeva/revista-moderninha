@@ -1,15 +1,20 @@
 {
   "tipo": "feed",
   "plataformas": [
-    "instagram"
+    "facebook"
   ],
   "imagens": [
-    "2026-12-14-0830-game-awards-vencedores.jpg"
+    "2026-12-14-1500-game-awards-vencedores.jpg"
   ],
   "titulo": "The Game Awards 2026: Veja Quem Ganhou!",
   "legenda": "Siga: @revistamoderninha\n\nThe Game Awards 2026: Veja Quem Ganhou!\n\n🏆 O Oscar dos games aconteceu na quinta-feira, em Los Angeles, e o grande vencedor foi GTA VI: o jogo da Rockstar levou Jogo do Ano e terminou a noite com oito troféus, incluindo o voto do público. (Lembrete: confira a classificação indicativa antes de jogar!)\n\nA Nintendo também comemorou: Pokémon Pokopia ganhou dois prêmios e o remake de Zelda: Ocarina of Time levou Melhor Direção de Arte.\n\nNos eSports e entre os criadores, a torcida brasileira não teve sorte: iShowSpeed foi eleito Criador de Conteúdo do Ano, à frente de Cellbit, e a Team Vitality venceu como Melhor Time, na categoria em que a LOUD concorria.\n\n#TheGameAwards #Games #Pokemon #eSports #RevistaModerninha\n\nFonte: Critical Hits | Imagem: Evan-Amos, domínio público (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Critical Hits",
   "origem": "https://criticalhits.com.br/games/os-31-vencedores-do-the-game-awards-2026",
   "foto_credito": "Evan-Amos, domínio público (Wikimedia Commons, ilustrativa)",
-  "status": "rascunho"
+  "status": "agendado",
+  "horario": "2026-12-14T15:00:00-03:00",
+  "aprovado_em": "2026-12-14T08:50:00-03:00",
+  "metodo": "Business Suite",
+  "pagina_facebook": "Toques legais",
+  "pendente": "Instagram @revistamoderninha: Business Suite no Chrome está no login do Facebook, sem acesso ao @revistamoderninha"
 }
