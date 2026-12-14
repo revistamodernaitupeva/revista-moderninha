@@ -1,7 +1,8 @@
 {
   "tipo": "feed",
   "plataformas": [
-    "facebook"
+    "facebook",
+    "instagram"
   ],
   "imagens": [
     "2026-12-14-1500-game-awards-vencedores.jpg"
@@ -14,7 +15,6 @@
   "status": "agendado",
   "horario": "2026-12-14T15:00:00-03:00",
   "aprovado_em": "2026-12-14T08:50:00-03:00",
-  "metodo": "Business Suite",
-  "pagina_facebook": "Toques legais",
-  "pendente": "Instagram @revistamoderninha: Business Suite no Chrome está no login do Facebook, sem acesso ao @revistamoderninha"
+  "metodo": "Business Suite (Facebook) + instagram.com Programar conteúdo (Instagram)",
+  "pagina_facebook": "Toques legais"
 }

@@ -2,6 +2,11 @@
 
 Repositório SÓ da Revista Moderninha (portal teen). Não misturar com o `publicador-revista-moderna` (Itupeva / Alto Uruguai).
 
+## Regra do dono (14/12/2026): publicar SEMPRE no Facebook e no Instagram
+- Facebook: Página **Toques legais** (é a página da Moderninha no Facebook), pelo Meta Business Suite no Chrome (login do Facebook do dono, ativo Toques legais). Composer: Criar post > foto > legenda > "Definir data e hora" > Programar. Para publicar na hora, desligar "Definir data e hora" e clicar Publicar. Na tela de turbinar, escolher "Talvez mais tarde".
+- Instagram: @revistamoderninha direto em instagram.com (Chrome logado como revistamoderninha). Criar > Postar > foto > recorte "Original" > Avançar > Avançar > legenda > "Programar conteúdo" (data e hora) > Programar; ou Compartilhar para publicar na hora.
+- Todo post aprovado vai para os dois, no mesmo horário.
+
 ## Como funciona
 - Posts ficam em `fila/` como par de arquivos: `NOME.json` + `NOME.jpg`.
 - O robô (`publicar.py`, workflow "Publicar") publica no Instagram e no Facebook pela API oficial da Meta.

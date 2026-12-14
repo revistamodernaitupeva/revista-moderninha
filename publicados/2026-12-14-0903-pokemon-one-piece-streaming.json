@@ -12,12 +12,13 @@
   "horario": "2026-12-14T09:03:00-03:00",
   "aprovado_em": "2026-12-14T08:58:00-03:00",
   "plataformas": [
-    "facebook"
+    "facebook",
+    "instagram"
   ],
   "metodo": "Business Suite",
   "pagina_facebook": "Toques legais",
-  "pendente": "Instagram @revistamoderninha sem acesso pelo Business Suite",
   "resultado": {
-    "facebook": "Toques legais, publicado 14/12 09:03 (id Business Suite 1443399307549989)"
+    "facebook": "Toques legais, publicado 14/12 09:03",
+    "instagram": "https://www.instagram.com/p/Dg7atjdgwQd/ (publicado 14/12 ~09:10)"
   }
 }
