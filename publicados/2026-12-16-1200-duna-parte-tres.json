@@ -1,7 +1,8 @@
 {
   "tipo": "feed",
   "plataformas": [
-    "instagram"
+    "instagram",
+    "facebook"
   ],
   "imagens": [
     "2026-12-16-1200-duna-parte-tres.jpg"
@@ -19,5 +20,7 @@
     "instagram": {
       "agendado_para": "2026-12-16T12:00:00-03:00"
     }
-  }
+  },
+  "pagina_facebook": "Toques legais",
+  "facebook_agendado_em": "2026-12-14"
 }

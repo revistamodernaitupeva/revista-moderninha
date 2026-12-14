@@ -1,7 +1,8 @@
 {
   "tipo": "feed",
   "plataformas": [
-    "instagram"
+    "instagram",
+    "facebook"
   ],
   "imagens": [
     "2026-12-18-2100-reveillon-rio-2027.jpg"
@@ -19,5 +20,7 @@
     "instagram": {
       "agendado_para": "2026-12-18T21:00:00-03:00"
     }
-  }
+  },
+  "pagina_facebook": "Toques legais",
+  "facebook_agendado_em": "2026-12-14"
 }
