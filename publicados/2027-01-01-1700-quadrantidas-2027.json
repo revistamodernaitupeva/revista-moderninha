@@ -11,6 +11,19 @@
   "legenda": "Siga: @revistamoderninha\n\nChuva de Meteoros Quadrântidas Tem Pico em 4 de Janeiro\n\n🌠 A primeira chuva de meteoros do ano, as Quadrântidas, tem pico por volta de 0h25 (Brasília) do dia 4 de janeiro de 2027.\n\nNo Brasil ela é difícil de ver, porque o radiante está no hemisfério norte. Em compensação, a Lua nova deixa o céu mais escuro.\n\n📅 4 de janeiro\n\n#Quadrantidas #Astronomia #Meteoros #Ceu #RevistaModerninha\n\nFonte: Catraca Livre | Imagem: International Gemini Observatory/NOIRLab, CC BY 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Catraca Livre",
   "foto_credito": "International Gemini Observatory/NOIRLab, CC BY 4.0 (Wikimedia Commons, ilustrativa)",
-  "status": "rascunho",
-  "lote": "2026-12-23 a 2027-01-01"
+  "status": "agendado",
+  "lote": "2026-12-23 a 2027-01-01",
+  "horario": "2027-01-01T17:00:00-03:00",
+  "aprovado_em": "2026-12-22T15:09:00-03:00",
+  "via": "Meta Business Suite / instagram.com (agendado pelo Claude no Chrome)",
+  "pagina_facebook": "Toques legais",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2027-01-01T17:00:00-03:00"
+    },
+    "facebook": {
+      "agendado_para": "2027-01-01T17:00:00-03:00"
+    }
+  },
+  "facebook_agendado_em": "2027-01-01T17:00:00-03:00"
 }

@@ -11,6 +11,19 @@
   "legenda": "Siga: @revistamoderninha\n\nAngry Birds 3 Chega Hoje aos Cinemas do Brasil\n\n🐦 Feliz Ano Novo! O primeiro dia de 2027 tem estreia nos cinemas: Angry Birds 3.\n\nNa versão brasileira, a dublagem tem Fábio Porchat e Marcelo Adnet.\n\n📅 1º de janeiro\n📍 Cinemas\n\n#AngryBirds3 #Cinema #Animacao #Estreia #RevistaModerninha\n\nFonte: Olhar Digital | Imagem: JIP, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Olhar Digital",
   "foto_credito": "JIP, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "status": "rascunho",
-  "lote": "2026-12-23 a 2027-01-01"
+  "status": "agendado",
+  "lote": "2026-12-23 a 2027-01-01",
+  "horario": "2027-01-01T12:00:00-03:00",
+  "aprovado_em": "2026-12-22T15:09:00-03:00",
+  "via": "Meta Business Suite / instagram.com (agendado pelo Claude no Chrome)",
+  "pagina_facebook": "Toques legais",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2027-01-01T12:00:00-03:00"
+    },
+    "facebook": {
+      "agendado_para": "2027-01-01T12:00:00-03:00"
+    }
+  },
+  "facebook_agendado_em": "2027-01-01T12:00:00-03:00"
 }

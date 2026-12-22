@@ -11,6 +11,19 @@
   "legenda": "Siga: @revistamoderninha\n\nShow Grátis do Black Eyed Peas em SP Troca Ingresso por Voluntariado\n\n🎤 Black Eyed Peas e João Gomes vão fazer show gratuito em São Paulo, mas com uma condição: o ingresso vem de quatro horas de voluntariado.\n\nÉ preciso ter conta no Nubank, ter 16 anos ou mais e se cadastrar em nurockcorps.com.br para escolher uma ação em ONG parceira.\n\n📅 17 de abril de 2027\n📍 Nubank Parque, São Paulo\n\n#BlackEyedPeas #JoaoGomes #NuRockCorps #Show #RevistaModerninha\n\nFonte: Catraca Livre | Imagem: Pjotr Mahhonin, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Catraca Livre",
   "foto_credito": "Pjotr Mahhonin, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "status": "rascunho",
-  "lote": "2026-12-23 a 2027-01-01"
+  "status": "agendado",
+  "lote": "2026-12-23 a 2027-01-01",
+  "horario": "2026-12-26T21:00:00-03:00",
+  "aprovado_em": "2026-12-22T15:09:00-03:00",
+  "via": "Meta Business Suite / instagram.com (agendado pelo Claude no Chrome)",
+  "pagina_facebook": "Toques legais",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-26T21:00:00-03:00"
+    },
+    "facebook": {
+      "agendado_para": "2026-12-26T21:00:00-03:00"
+    }
+  },
+  "facebook_agendado_em": "2026-12-26T21:00:00-03:00"
 }

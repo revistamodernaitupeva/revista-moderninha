@@ -11,6 +11,19 @@
   "legenda": "Siga: @revistamoderninha\n\nBABYMONSTER Faz Show em São Paulo em 18 de Março\n\n🎤 Fãs de K-pop, anotem: BABYMONSTER faz show único em São Paulo no dia 18 de março de 2027.\n\n📅 18 de março\n📍 Suhai Music Hall\n🎟️ De R$ 260 a R$ 920\n\n#BABYMONSTER #KPop #Show #SaoPaulo #RevistaModerninha\n\nFonte: Omelete | Imagem: Martin Falbisoner, CC BY-SA 4.0 (ilustrativa) | Texto de Revista Moderninha",
   "fonte": "Omelete",
   "foto_credito": "Martin Falbisoner, CC BY-SA 4.0 (Wikimedia Commons, ilustrativa)",
-  "status": "rascunho",
-  "lote": "2026-12-23 a 2027-01-01"
+  "status": "agendado",
+  "lote": "2026-12-23 a 2027-01-01",
+  "horario": "2026-12-29T21:00:00-03:00",
+  "aprovado_em": "2026-12-22T15:09:00-03:00",
+  "via": "Meta Business Suite / instagram.com (agendado pelo Claude no Chrome)",
+  "pagina_facebook": "Toques legais",
+  "resultado": {
+    "instagram": {
+      "agendado_para": "2026-12-29T21:00:00-03:00"
+    },
+    "facebook": {
+      "agendado_para": "2026-12-29T21:00:00-03:00"
+    }
+  },
+  "facebook_agendado_em": "2026-12-29T21:00:00-03:00"
 }
